@@ -5,3 +5,5 @@
 !UploadCfg.template
 !inspect_dump.py
 !switch_mode.py
+!verify_factory.py
+!RECOVERY.md
