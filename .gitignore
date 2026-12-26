@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README.md
+!Read-EC200A.ps1
+!UploadCfg.template
+!inspect_dump.py
+!switch_mode.py
